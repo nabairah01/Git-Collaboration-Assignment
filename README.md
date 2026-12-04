@@ -19,11 +19,6 @@
 
 
 
-Place your work in the submissions/ folder.
-
-
-
-
 
 
 
@@ -31,4 +26,4 @@ Place your work in the submissions/ folder.
 
 ## Getting Started
 
-Place your work in the drafts/ folder.
+Complete [CHECKLIST.md](CHECKLIST.md), then place your work in the submissions/ folder.
